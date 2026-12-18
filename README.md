@@ -251,6 +251,7 @@ First, let's look at the technology stack for autonomous driving. In order to un
 * [Apolloscape](http://apolloscape.auto/scene.html#) - Apolloscape provides images with 10x higher resolution and pixel-level annotation. And also Provides multiple levels of scene complexity.
 * [nuScenes](https://www.nuscenes.org/overview) - The nuScenes dataset (pronounced /nuːsiːnz/) is a public large-scale dataset for autonomous driving provided by nuTonomy-Aptiv.
 * [Waymo Open Dataset](https://waymo.com/open/) - The Waymo Open Dataset is comprised of high-resolution sensor data collected by Waymo self-driving cars in a wide variety of conditions.
+* [RoadData.AI Weather Library Sample [Videos]](https://huggingface.co/datasets/roaddata-ai/weather-library-sample) - Real dashcam driving video in snow, rain, fog, low sun and on wet roads across the northern United States, each clip checked by eye and, for snow and rain, against the public weather archive for that place and hour. Free evaluation sample; more on the [catalog](https://catalog.roaddata.ai/weather/?utm_source=github&utm_medium=repo&utm_campaign=awesome-self-driving-car).
 
 
 #### Traffic Sign
