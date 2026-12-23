@@ -85,6 +85,7 @@ First, let's look at the technology stack for autonomous driving. In order to un
 * [TensorFlow](https://www.tensorflow.org/) - TensorFlow is an open source software library for numerical computation using data flow graphs. Used for automatic driving perception and prediction.
 * [ompl](https://ompl.kavrakilab.org/) - The Open Motion Planning Library.
 * [FusionCore](https://github.com/manankharwar/fusioncore) - A ROS 2 UKF fusing GPS, IMU, and wheel odometry with adaptive noise estimation and GPS outlier rejection for robust outdoor localization.
+* [nvmt](https://github.com/abduallahmohamed/nvmt) - Python tracker fusing IMU, GPS, compass and wheel speed at different rates, including late measurements and GPS outages. `pip install nvmt`.
 
 
 <a name="courses" />
@@ -95,6 +96,7 @@ First, let's look at the technology stack for autonomous driving. In order to un
 * [BitTiger Build Your Own Autonomous Vehicle Mastery Program](https://www.bittiger.io/livecourses/2yG3CYMWRdAgDguzK) - Two weeks of live classes in Bay Area taught by engineers from [Vector.ai](http://vectorai.io/) on building a self-driving mini car from ground up. Topics include deep learning, ROS, sensors, computer vision, localization, mapping and control. The program costs $7,000.
 * [Apollo Autopilot Introduction](http://bit.baidu.com/Subject/index/id/16.html) - Note:  it's a Chinese tutorial. This is an open class between Baidu and Peking University. It is very comprehensive and detailed, which is a good introductory course.
 * [Autonomous Vehicle Control Beginners Guide](https://shisatoyano.github.io/AutonomousVehicleControlBeginnersGuide/) - A free open textbook with Python simulations of localization, mapping, path planning, path tracking and perception. Each algorithm is a short script with an animation, and the [code is on GitHub](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide).
+* [The Field Guide to Non-Visual Motion Tracking](https://abduallahmohamed.com/nvmt/) - A free 742-page book on localization without cameras: IMU calibration, GNSS, Kalman-filter fusion, learned motion models and motion prediction, with runnable Python code and real walking and driving data.
 
 
 <a name="papers-blogs" />
