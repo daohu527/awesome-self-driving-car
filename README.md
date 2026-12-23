@@ -251,6 +251,7 @@ First, let's look at the technology stack for autonomous driving. In order to un
 * [Apolloscape](http://apolloscape.auto/scene.html#) - Apolloscape provides images with 10x higher resolution and pixel-level annotation. And also Provides multiple levels of scene complexity.
 * [nuScenes](https://www.nuscenes.org/overview) - The nuScenes dataset (pronounced /nuːsiːnz/) is a public large-scale dataset for autonomous driving provided by nuTonomy-Aptiv.
 * [Waymo Open Dataset](https://waymo.com/open/) - The Waymo Open Dataset is comprised of high-resolution sensor data collected by Waymo self-driving cars in a wide variety of conditions.
+* [DEPLOY Robotaxi Registry](https://registry.deploy.report/robotaxis) - Open, sourced records of robotaxi and autonomous vehicle deployments by city, with operators, incidents, recalls and regulations. Free API and a weekly CC BY 4.0 dataset on [Hugging Face](https://huggingface.co/datasets/deployreport/deploy-registry).
 
 
 #### Traffic Sign
